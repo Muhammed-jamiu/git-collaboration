@@ -4,10 +4,75 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Git Collaboration SECTION</title>
+    <style>
+        body{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+        }
+
+        .submit-btn{
+            background-color: green;
+            color: white;
+            border: none;
+            width: 50%;
+            padding: 10px;
+            border-radius: 10px;
+            margin-bottom: 10px;
+            cursor: pointer;
+        }
+        .container{
+            text-align: center;
+            border: 2px solid blue;
+            border-radius: 10px;
+            background-color:blue;
+            color: white;
+            width: 500px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            margin-top: 10px;
+        }
+
+        .close-btn{
+            color:white;
+            width: 60px;
+            padding: 4px;
+            position: relative;
+            right: -220px;
+            top: 18px;
+            font-weight: bold;
+            letter-spacing: 1px;
+            cursor: pointer;
+        }
+        /* .modal-body{
+            border: 1px solid red;
+        } */
+    </style>
 </head>
 <body>
     <div>
         working on Git Collaboration Section
+    </div>
+    <div class="container">
+        <div class="close-btn" title="Close">X</div>
+        <div class="modal-header">
+            <h3>Hello, Welcome Back</h3>
+            <small>Once you are here, you are covered</small>
+        </div>
+        <div class="modal-content">
+            <div class="modal-img">
+                <img src="" alt="">
+            </div>
+            <div class="modal-body">
+                <h3>Modal Tittle</h3>
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsa consectetur voluptate obcaecati laborum molestiae cumque modi officia excepturi a veritatis laboriosam optio, quas distinctio impedit eius quidem aut sequi atque.</p>
+            </div>
+<button class="submit-btn">Send</button>
+        </div>
     </div>
 </body>
 </html>
